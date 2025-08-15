@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H V Srushti - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Calibri', 'Arial', sans-serif;
+            line-height: 1.3;
+            color: #333;
+            background: white;
+            font-size: 11pt;
+            padding: 0.5in;
+            max-width: 8.5in;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+        
+        .name {
+            font-size: 24pt;
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5px;
+            font-size: 10pt;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .section {
+            margin-bottom: 18px;
+        }
+        
+        .section-title {
+            font-size: 12pt;
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .education-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 10px;
+            margin-bottom: 6px;
+            align-items: center;
+        }
+        
+        .education-left {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .education-degree {
+            font-weight: bold;
+            color: #000;
+            font-size: 11pt;
+        }
+        
+        .education-school {
+            color: #333;
+            font-size: 10pt;
+            margin-top: 2px;
+        }
+        
+        .education-year {
+            color: #333;
+            font-size: 10pt;
+            text-align: right;
+        }
+        
+        .project {
+            margin-bottom: 15px;
+        }
+        
+        .project-title {
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 4px;
+            font-size: 11pt;
+        }
+        
+        .project-description {
+            color: #333;
+            margin-bottom: 4px;
+            line-height: 1.3;
+            font-size: 10.5pt;
+        }
+        
+        .project-description li {
+            margin-bottom: 2px;
+            margin-left: 15px;
+        }
+        
+        .tech-stack {
+            color: #000;
+            font-weight: bold;
+            font-size: 10pt;
+            margin-top: 3px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .skill-category {
+            margin-bottom: 12px;
+        }
+        
+        .skill-title {
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 4px;
+            font-size: 10.5pt;
+        }
+        
+        .skill-items {
+            color: #333;
+            font-size: 10pt;
+            line-height: 1.3;
+        }
+        
+        .achievement-item {
+            margin-bottom: 10px;
+        }
+        
+        .achievement-title {
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 3px;
+            font-size: 10.5pt;
+        }
+        
+        .achievement-description {
+            color: #333;
+            font-size: 10pt;
+            line-height: 1.3;
+        }
+        
+        .volunteer-item {
+            margin-bottom: 10px;
+        }
+        
+        .volunteer-title {
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 3px;
+            font-size: 10.5pt;
+        }
+        
+        .volunteer-description {
+            color: #333;
+            font-size: 10pt;
+            line-height: 1.3;
+        }
+        
+        /* Print optimization */
+        @media print {
+            body {
+                padding: 0.3in;
+                font-size: 10pt;
+            }
+            .name {
+                font-size: 22pt;
+            }
+            .section-title {
+                font-size: 11pt;
+            }
+        }
+        
+        @page {
+            margin: 0.5in;
+            size: letter;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="name">H V SRUSHTI</div>
+        <div class="contact-grid">
+            <div class="contact-item">📧 srushti181203@gmail.com</div>
+            <div class="contact-item">📞 +91 9019835994</div>
+            <div class="contact-item">📍 Bengaluru, India</div>
+            <div class="contact-item">🔗 LinkedIn: H V Srushti</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+        <div class="education-grid">
+            <div class="education-left">
+                <div class="education-degree">Bachelor of Engineering</div>
+                <div class="education-school">JSS Academy of Technical Education, Bangalore</div>
+            </div>
+            <div class="education-year">2022 – 2026 (Pursuing)</div>
+        </div>
+        <div class="education-grid">
+            <div class="education-left">
+                <div class="education-degree">Pre-University Course (PUC)</div>
+                <div class="education-school">S. Nijalingappa PU College</div>
+            </div>
+            <div class="education-year">2020 – 2022</div>
+        </div>
+        <div class="education-grid">
+            <div class="education-left">
+                <div class="education-degree">SSLC (10th)</div>
+                <div class="education-school">KLE Society's School, Rajajinagar</div>
+            </div>
+            <div class="education-year">2020</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Projects</div>
+        
+        <div class="project">
+            <div class="project-title">Smart City Management System</div>
+            <ul class="project-description">
+                <li>Developed a comprehensive city management application using Java with NetBeans IDE</li>
+                <li>Implemented MySQL database integration with JDBC connectivity for efficient data management</li>
+                <li>Created user-friendly interfaces for city administration and citizen service management</li>
+            </ul>
+            <div class="tech-stack">Tech Stack: Java, NetBeans, MySQL, MySQL JDBC Connector</div>
+        </div>
+
+        <div class="project">
+            <div class="project-title">Fake News Detection System</div>
+            <ul class="project-description">
+                <li>Built an intelligent system to classify news articles as authentic or fake using machine learning</li>
+                <li>Developed Chrome extension integration to analyze news URLs in real-time</li>
+                <li>Implemented logistic regression model for accurate news classification</li>
+            </ul>
+            <div class="tech-stack">Tech Stack: Python, Logistic Regression, Chrome Extension APIs</div>
+        </div>
+
+        <div class="project">
+            <div class="project-title">AI-Powered Web Scraping Tool</div>
+            <ul class="project-description">
+                <li>Engineered an intelligent web scraper with automatic data extraction capabilities</li>
+                <li>Implemented LLM integration for contextual data summarization and formatting</li>
+            </ul>
+            <div class="tech-stack">Tech Stack: Python, BeautifulSoup, LLaMA, LangChain</div>
+        </div>
+
+        <div class="project">
+            <div class="project-title">Interactive 3D Portfolio Website</div>
+            <ul class="project-description">
+                <li>Developed a dynamic portfolio featuring immersive 3D animations and interactive user interface</li>
+                <li>Enhanced user engagement through responsive design and seamless navigation</li>
+            </ul>
+            <div class="tech-stack">Tech Stack: React.js, Three.js, Vite, Generative AI</div>
+        </div>
+
+        <div class="project">
+            <div class="project-title">Sales Analytics Dashboard</div>
+            <ul class="project-description">
+                <li>Built a comprehensive Power BI dashboard utilizing BlinkIt dataset to visualize sales patterns</li>
+                <li>Implemented interactive filters by year and location for granular data analysis</li>
+                <li>Created visualizations for item trends, geographic sales distribution, and revenue metrics</li>
+            </ul>
+            <div class="tech-stack">Tech Stack: Power BI, DAX, Data Modeling</div>
+        </div>
+
+        <div class="project">
+            <div class="project-title">Global Energy Management System</div>
+            <ul class="project-description">
+                <li>Analyzed global energy consumption patterns across multiple sources (hydro, wind, solar, etc.)</li>
+                <li>Developed interactive dashboards embedded into a responsive website</li>
+                <li>Visualized energy conversion metrics and country-specific consumption data</li>
+            </ul>
+            <div class="tech-stack">Tech Stack: Power BI, React.js, HTML, API Integration</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Skills</div>
+        <div class="skills-grid">
+            <div>
+                <div class="skill-category">
+                    <div class="skill-title">Programming</div>
+                    <div class="skill-items">Python, JavaScript, Java</div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-title">Web Development</div>
+                    <div class="skill-items">React.js, HTML, CSS, Vite</div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-title">AI & Analytics</div>
+                    <div class="skill-items">Generative AI, LLM Analysis, Data Modeling</div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-title">Data Visualization</div>
+                    <div class="skill-items">Power BI, Interactive Dashboards, Data Storytelling</div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-title">Soft Skills</div>
+                    <div class="skill-items">Leadership, Communication, Teamwork, Problem-solving</div>
+                </div>
+            </div>
+            
+            <div>
+                <div class="skill-category">
+                    <div class="skill-title">Libraries & Tools</div>
+                    <div class="skill-items">Three.js, LangChain, LLaMA, BeautifulSoup</div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-title">Database & Development</div>
+                    <div class="skill-items">MySQL, NetBeans, MySQL JDBC Connector</div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="skill-title">Machine Learning</div>
+                    <div class="skill-items">Logistic Regression, Chrome Extension Development</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Volunteering</div>
+        <div class="volunteer-item">
+            <div class="volunteer-title">Volunteer Teacher | 1 Year</div>
+            <div class="volunteer-description">Taught English and other subjects to underprivileged children<br>
+            Developed and implemented engaging educational activities<br>
+            <strong>Make A Difference (MAD NGO)</strong></div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Achievements & Leadership</div>
+        <div class="achievement-item">
+            <div class="achievement-title">Department Fest Organization Committee Head</div>
+            <div class="achievement-description">Spearheaded planning and execution of technical events and competitions<br>
+            Led organization of campus-wide cultural events and managed cross-functional teams</div>
+        </div>
+        <div class="achievement-item">
+            <div class="achievement-title">College Cultural Fest Coordinator</div>
+        </div>
+    </div>
+</body>
+</html>
